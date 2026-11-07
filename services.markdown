@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Services
+title: Work With Me
 permalink: /services/
 ---
 
@@ -199,6 +199,7 @@ permalink: /services/
     <li><strong>Written scope before any deposit.</strong> You sign off on an SOW — deliverables, timeline, and payment milestones — before I write a line of code.</li>
     <li><strong>You own the repo.</strong> Code, deployment access, and a <code>CLAUDE.md</code> that any engineer (or you with Claude Code) can pick up.</li>
     <li><strong>I've shipped my own.</strong> Tempo64, Echo Chamber, PodRank, ScalePal — all live in the App Store, built solo. Proof I can take an idea to a store listing without hand-holding.</li>
+    <li><strong>You're hiring a real business.</strong> Work is delivered through <strong>Okoro Tech Consulting LLC</strong>. Contracts, invoicing, and IP assignment all run through the company.</li>
   </ul>
 </section>
 
@@ -208,7 +209,7 @@ permalink: /services/
 
   <div class="faq-item">
     <h3>How does payment work?</h3>
-    <p>Stripe Invoice. 50% deposit upfront, 50% on delivery for the portfolio and iOS tiers. Full-stack tier is 30/30/40 against milestones we agree on in the SOW I send before any deposit.</p>
+    <p>Stripe Invoice from Okoro Tech Consulting LLC. 50% deposit upfront, 50% on delivery for the portfolio and iOS tiers. Full-stack tier is 30/30/40 against milestones we agree on in the SOW I send before any deposit.</p>
   </div>
 
   <div class="faq-item">
