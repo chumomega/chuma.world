@@ -1,29 +1,31 @@
 /* ── 0. Variables ─────────────────────────────────────── */
 :root {
-  --color-primary: #014397;
-  --color-primary-dark: #012d6e;
+  --color-primary: #0F3D2E;
+  --color-primary-dark: #0A2A20;
+  --color-accent: #D9A441;
   --color-text: #1a1a2e;
   --color-text-muted: #6b7280;
   --color-page: #faf9f7;
   --color-bg: #ffffff;
-  --color-bg-alt: #f8fafc;
+  --color-bg-alt: #f6f8f6;
   --color-border: #e5e7eb;
-  --color-source-bg: rgba(1, 67, 151, 0.08);
+  --color-source-bg: rgba(15, 61, 46, 0.08);
   --radius: 10px;
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.07);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
 }
 
 [data-theme="dark"] {
-  --color-primary: #60a5fa;
-  --color-primary-dark: #3b82f6;
-  --color-text: #e2e8f0;
-  --color-text-muted: #94a3b8;
-  --color-page: #0b1220;
-  --color-bg: #131b2c;
-  --color-bg-alt: #1e293b;
-  --color-border: #2a3548;
-  --color-source-bg: rgba(96, 165, 250, 0.15);
+  --color-primary: #D9A441;
+  --color-primary-dark: #C48F2F;
+  --color-accent: #D9A441;
+  --color-text: #e8ece9;
+  --color-text-muted: #9bb0a5;
+  --color-page: #08150f;
+  --color-bg: #0F2219;
+  --color-bg-alt: #16301f;
+  --color-border: #24402f;
+  --color-source-bg: rgba(217, 164, 65, 0.15);
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
 }
@@ -101,6 +103,19 @@ a {
 .cta-button--outline:visited {
   background-color: transparent;
   color: var(--color-text);
+}
+
+[data-theme="dark"] .cta-button,
+[data-theme="dark"] .cta-button:hover,
+[data-theme="dark"] .cta-button:active,
+[data-theme="dark"] .cta-button:visited {
+  color: #0F3D2E;
+}
+
+/* Gold accent rule under the header, echoing the logo's underline */
+.site-header {
+  border-top-color: #0F3D2E;
+  border-bottom: 3px solid var(--color-accent);
 }
 
 /* ── 4. Hero Section ──────────────────────────────────── */

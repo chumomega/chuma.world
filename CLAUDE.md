@@ -34,7 +34,7 @@ bundle exec jekyll serve
 - `head.html` loads `/assets/main.css` (minima's compiled output) AND `assets/css/main.css` (custom)
 - To override minima theme variables, create `assets/main.scss` — it will take precedence over the theme's file
 - CTA button styles (`.cta-button`) are currently duplicated inline in `index.markdown` and `videos.markdown` — should be centralized in `assets/css/main.css`
-- Brand color: `#014397` (blue) — used for CTA buttons, favicon, and PWA `theme_color`
+- Brand colors (from the Okoro Tech Consulting logo): forest green `#0F3D2E` (primary) and gold `#D9A441` (accent). Dark mode flips primary to gold. Used for CTA buttons, favicon, header rule, and PWA `theme_color`
 
 ## Theme Toggle
 - Light/dark theme is applied via a `data-theme` attribute on `<html>`, set in an inline script in `_includes/head.html` *before* render to avoid flash-of-unstyled-content
@@ -42,7 +42,7 @@ bundle exec jekyll serve
 - `toggleTheme()` (defined in same script) flips the attribute and persists to localStorage — wire it to a button if exposing a manual toggle
 
 ## Favicons & PWA Icons
-- Source of truth: `assets/favicon/favicon.svg` — a simple monogram "C" (white on `#014397`, rounded-square background). All other sizes are generated from it.
+- Source of truth: `assets/favicon/favicon.svg` — an "O" monogram with gold underline (white + `#D9A441` on `#0F3D2E`, rounded-square background), taken from the Okoro logo. All other sizes are generated from it.
 - Generated outputs in `assets/favicon/`: `favicon.ico` (16/32/48 multi-size), `favicon-48x48.png`, `apple-touch-icon.png` (180), `web-app-manifest-192x192.png`, `web-app-manifest-512x512.png`
 - `*.old.*` files in the same dir are the previous (photo-crop) favicons, kept as backups; safe to delete once the new set is confirmed live
 - Regenerate after editing `favicon.svg`:
