@@ -16,7 +16,7 @@ permalink: /
 <section class="hero">
   <div class="hero-text">
     <h1>Chuma Okoro</h1>
-    <p class="hero-tagline">Senior Software Engineer &middot; Builder</p>
+    <p class="hero-tagline">Senior Software Engineer at Bloomberg</p>
     <p class="hero-tagline">Founder, <a href="{{ site.baseurl }}/services/">Okoro Tech Consulting</a></p>
   </div>
   <div class="hero-image">
@@ -27,7 +27,7 @@ permalink: /
 <!-- About Section -->
 <section id="about">
   <p>
-    Raised in Brooklyn by Nigerian immigrants, I fell in love with computers early — fixing routers, installing Flash games, building websites and animations in middle school — and never looked back. I've built systems at companies like Bloomberg, Amazon, and Etsy, and hold an MBA from the Zicklin School of Business. Today I build scalable, reliable, and maintainable software that delivers results for customers.
+    Raised in Brooklyn by Nigerian immigrants, I fell in love with computers early — fixing routers, installing Flash games, building websites and animations in middle school — and never looked back. I've built systems at companies like Bloomberg, Amazon, and Etsy, and hold a BS in Computer Science (cum laude) from Brooklyn College and an MBA from the Zicklin School of Business. Today I build scalable, reliable, and maintainable software that delivers results for customers.
   </p>
   <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button">Book a scoping call</a>
   <a href="mailto:{{ site.email }}" class="cta-button cta-button--outline">Or email me</a>
