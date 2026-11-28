@@ -3,7 +3,14 @@
     <div class="wrapper">
       {%- assign default_paths = site.pages | map: "path" -%}
       {%- assign page_paths = site.header_pages | default: default_paths -%}
-      <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+      {%- if page.brand == "otc" -%}
+        {%- assign brand_name = "Okoro Tech Consulting" -%}
+        {%- assign brand_href = "/services/" -%}
+      {%- else -%}
+        {%- assign brand_name = site.title -%}
+        {%- assign brand_href = "/" -%}
+      {%- endif -%}
+      <a class="site-title" rel="author" href="{{ brand_href | relative_url }}">{{ brand_name | escape }}</a>
   
       {%- if page_paths -%}
         <nav class="site-nav">

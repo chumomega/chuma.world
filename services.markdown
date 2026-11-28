@@ -2,6 +2,7 @@
 layout: page
 title: Work With Me
 permalink: /services/
+brand: otc
 og_title: "Okoro Tech Consulting — Your tech side, handled."
 og_image: /assets/og-cover-services.png
 og_image_alt: "Okoro Tech Consulting — Your tech side, handled."

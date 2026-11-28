@@ -2,6 +2,7 @@
 layout: page
 title: Refer a Client
 permalink: /refer/
+brand: otc
 og_title: "Okoro Tech Consulting — Referral Program"
 og_image: /assets/og-cover-services.png
 og_image_alt: "Okoro Tech Consulting — Your tech side, handled."
