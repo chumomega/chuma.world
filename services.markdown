@@ -248,6 +248,33 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
   <p>20 minutes. We scope your project, see if it's a fit, and you walk away with a clearer plan either way.</p>
   <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button">Book a 20-min scoping call</a>
   <p class="services-cta-fallback">
-    Or <a href="mailto:{{ site.email }}?subject=Project%20inquiry">email me</a> with a sentence about your project.
+    Or <a href="mailto:{{ site.email }}?subject=Project%20inquiry">email me</a> with a sentence about your project — or find Okoro Tech Consulting on <a href="https://www.linkedin.com/company/okorotechconsulting/" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://www.instagram.com/okorotechconsulting/" target="_blank" rel="noopener">Instagram</a>.
   </p>
 </section>
+
+<!-- Referral + Share -->
+<section class="services-refer">
+  <h2>Not for you? Know someone it is for?</h2>
+  <p>
+    Refer a client and keep <strong>10% of their first engagement</strong> — paid out when the first invoice clears.
+    <a href="{{ site.baseurl }}/refer/">How referrals work →</a>
+  </p>
+  <div class="share-buttons">
+    <button type="button" class="share-button" data-share-copy="https://okorotechconsulting.com">Copy link</button>
+    <a class="share-button" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fokorotechconsulting.com" target="_blank" rel="noopener">Share on LinkedIn</a>
+    <a class="share-button" href="mailto:?subject=Okoro%20Tech%20Consulting&body=Thought%20of%20you%20%E2%80%94%20https%3A%2F%2Fokorotechconsulting.com">Email a friend</a>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('[data-share-copy]').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var url = btn.getAttribute('data-share-copy');
+      navigator.clipboard.writeText(url).then(function() {
+        var original = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(function() { btn.textContent = original; }, 1500);
+      });
+    });
+  });
+</script>
