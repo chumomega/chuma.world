@@ -17,9 +17,9 @@
 
   <!-- Text column -->
   <g font-family="Helvetica, 'Helvetica Neue', Arial, sans-serif" fill="#ffffff">
-    <text x="570" y="265" font-size="92" font-weight="700">Chuma Okoro</text>
-    <text x="570" y="335" font-size="34" font-weight="400" fill="#B6C9BE">Founder, Okoro Tech Consulting</text>
-    <text x="570" y="385" font-size="34" font-weight="400" fill="#B6C9BE">Senior Software Engineer at Bloomberg</text>
-    <text x="570" y="495" font-size="30" font-weight="700" fill="#D9A441">chuma.world</text>
+    <text x="570" y="275" font-size="78" font-weight="700">Okoro Tech</text>
+    <text x="570" y="365" font-size="78" font-weight="700">Consulting</text>
+    <text x="570" y="435" font-size="34" font-weight="400" fill="#B6C9BE">Your tech side, handled.</text>
+    <text x="570" y="525" font-size="30" font-weight="700" fill="#D9A441">chuma.world</text>
   </g>
 </svg>
