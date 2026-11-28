@@ -16,8 +16,8 @@ permalink: /
 <section class="hero">
   <div class="hero-text">
     <h1>Chuma Okoro</h1>
-    <p class="hero-tagline">Senior Software Engineer at Bloomberg</p>
     <p class="hero-tagline">Founder, <a href="{{ site.baseurl }}/services/">Okoro Tech Consulting</a></p>
+    <p class="hero-tagline">Senior Software Engineer at Bloomberg</p>
   </div>
   <div class="hero-image">
     <img src="{{ site.baseurl }}/assets/IMG_4294.JPG" alt="Chuma Okoro" />
