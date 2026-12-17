@@ -2,17 +2,17 @@
 layout: page
 title: DoodleClue
 permalink: /doodleclue/
-og_title: "DoodleClue — Draw it. Let the AI guess."
-og_description: "A reverse-Pictionary iOS game. You get a word, you draw it, Claude takes 3 guesses. Coming soon to the App Store."
+og_title: "DoodleClue — You doodle. We guess."
+og_description: "A reverse-Pictionary iOS game. You get a word, you draw it, we take 3 guesses. Coming soon to the App Store."
 ---
 
 <section class="services-hero">
   <img src="{{ site.baseurl }}/assets/doodleclue_icon.png"
        alt="DoodleClue app icon"
        style="width: 160px; height: 160px; border-radius: 36px; box-shadow: 0 10px 30px rgba(0,0,0,.18); margin-bottom: 1rem;" />
-  <h1>Draw it. Let the AI guess.</h1>
+  <h1>You doodle. We guess.</h1>
   <p class="services-hero-tagline">
-    You get a word. You doodle it. Claude's vision model takes <strong>three guesses</strong>. Build a streak, ride the "so close" rush, see what the AI sees.
+    You get a word. You doodle it. We take <strong>three guesses</strong>. Build a streak, ride the "so close" rush, see what we come up with.
   </p>
   <a href="#notify" class="cta-button">Coming soon to the App Store</a>
 </section>
@@ -29,8 +29,8 @@ og_description: "A reverse-Pictionary iOS game. You get a word, you draw it, Cla
       <p>Finger or Apple Pencil, 7 ink colors, as rough or as detailed as you want.</p>
     </li>
     <li>
-      <h3>Watch the AI guess</h3>
-      <p>Three best guesses from Claude Haiku 4.5 vision. Match any and the streak keeps going.</p>
+      <h3>See what we come up with</h3>
+      <p>Three best guesses, one shot. Match any of them and the streak keeps going.</p>
     </li>
   </ol>
 </section>
