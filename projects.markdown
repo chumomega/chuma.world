@@ -8,6 +8,25 @@ permalink: /projects/
 
 <div class="project-card" markdown="1">
 
+<img src="{{ site.baseurl }}/assets/doodleclue_icon.png" alt="DoodleClue app icon" />
+
+## DoodleClue
+Reverse-Pictionary for iOS: you get a word, you doodle it, Claude's vision model takes three guesses. SwiftUI + PencilKit + StoreKit 2, with a Cloudflare Worker proxy keeping the AI key off the device. Coming soon to the App Store.
+[Learn more](/doodleclue/) &nbsp;·&nbsp; [View on GitHub](https://github.com/chumomega/DoodleClue)
+
+<div class="lang-bar">
+  <span class="lang-seg" style="width:88%;background:#FA7343"></span>
+  <span class="lang-seg" style="width:12%;background:#3178c6"></span>
+</div>
+<div class="lang-legend">
+  <span class="lang-item"><span class="lang-dot" style="background:#FA7343"></span><b>Swift</b> 88%</span>
+  <span class="lang-item"><span class="lang-dot" style="background:#3178c6"></span><b>TypeScript</b> 12%</span>
+</div>
+
+</div>
+
+<div class="project-card" markdown="1">
+
 <img src="{{ site.baseurl }}/assets/tempo64_icon.png" alt="Tempo64 app icon" />
 
 ## Tempo64
