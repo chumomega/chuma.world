@@ -26,7 +26,7 @@ We may suspend access if we reasonably believe you are violating these terms.
 
 ## 3. Subscriptions (DoodleClue Pro)
 
-DoodleClue offers an optional **auto-renewing monthly subscription** called **DoodleClue Pro** (product ID `com.chumomega.doodleclue.pro.monthly`).
+DoodleClue offers an optional **auto-renewing monthly subscription** called **DoodleClue Pro** (product ID `com.okorotechconsulting.doodleclue.pro.monthly`).
 
 - **Price:** $4.99 USD per month (or local equivalent).
 - **Length:** One month, renewing automatically each month.
