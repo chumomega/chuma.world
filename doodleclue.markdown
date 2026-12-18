@@ -41,22 +41,22 @@ og_description: "A reverse-Pictionary iOS game. You get a word, you draw it, we 
   <div class="service-card">
     <h3>Free</h3>
     <p class="service-price">$0</p>
-    <p class="service-tagline">Enough to try it out and get hooked.</p>
+    <p class="service-tagline">All the game, with ads between rounds.</p>
     <ul>
-      <li><strong>5 guesses per calendar month</strong></li>
+      <li><strong>Unlimited rounds</strong>, solo + party + multiplayer</li>
       <li>Full word list and streak tracking</li>
-      <li>No ads, no tracking</li>
+      <li>Short ad between rounds</li>
     </ul>
-    <p class="service-timeline">Resets on the 1st of every month.</p>
+    <p class="service-timeline">No sign-up, no credit card.</p>
   </div>
 
   <div class="service-card">
     <h3>DoodleClue Pro</h3>
     <p class="service-price">$4.99 / month</p>
-    <p class="service-tagline">For when 5 isn't enough.</p>
+    <p class="service-tagline">Lose the ads. Keep the streak.</p>
     <ul>
-      <li><strong>1,000 guesses per month</strong></li>
-      <li>Cancel any time from iOS Settings</li>
+      <li><strong>No ads between rounds</strong></li>
+      <li><strong>Eraser tool</strong> while you draw</li>
       <li>Supports a solo dev shipping good things</li>
     </ul>
     <p class="service-not-included"><strong>Auto-renewing subscription:</strong> renews every month at the price above unless cancelled at least 24 hours before the end of the current period. Manage or cancel in <em>Settings → Apple ID → Subscriptions</em>.</p>

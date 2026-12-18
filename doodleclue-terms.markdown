@@ -30,13 +30,13 @@ DoodleClue offers an optional **auto-renewing monthly subscription** called **Do
 
 - **Price:** $4.99 USD per month (or local equivalent).
 - **Length:** One month, renewing automatically each month.
-- **What you get:** Up to 1,000 AI guess requests per calendar month while the subscription is active.
+- **What you get:** No ads between rounds + eraser tool while you draw.
 - **Payment:** Charged to your Apple ID account at confirmation of purchase.
 - **Renewal:** Automatically renews unless cancelled at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours of the end of the current period.
 - **Managing your subscription:** Open **Settings → Apple ID → Subscriptions** on your iPhone, or on the web at [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions). You can turn off auto-renewal at any time.
 - **Cancellation:** Cancelling takes effect at the end of the current paid period — you keep Pro access until then.
 - **Refunds:** Handled by Apple per [Apple's refund policy](https://support.apple.com/HT204084). We do not process refunds directly.
-- **Free tier:** Up to 5 AI guess requests per calendar month without a subscription.
+- **Free tier:** Unlimited rounds with short ads between rounds, served by Google AdMob.
 
 Prices and quotas may change in future versions of the App. Changes take effect from the version in which they appear and do not retroactively affect your current billing period.
 

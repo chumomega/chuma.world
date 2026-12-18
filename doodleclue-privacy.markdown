@@ -11,8 +11,9 @@ permalink: /doodleclue/privacy/
 DoodleClue is a doodle-guessing game. It needs to send the drawings you make inside the app to an AI vision model to guess what they are. Beyond that, it collects effectively nothing about you.
 
 - **No account.** You don't create a login.
-- **No tracking.** No analytics, no third-party SDKs, no advertising IDs.
+- **No analytics or in-house tracking** by us.
 - **No personal data on our servers.** We don't have a user database.
+- **Advertising.** Free users see occasional ads between rounds served by **Google AdMob**. If you allow App Tracking, AdMob may use your Apple Advertising Identifier to personalise those ads. If you deny, you still see ads but they're non-personalised.
 - **Payments** are handled entirely by Apple via the App Store.
 
 ## What we send off your device, and where
@@ -26,13 +27,22 @@ That request goes to a **Cloudflare Worker** operated by Okoro Tech Consulting L
 
 No part of the request includes your name, email, device ID, IP address, or any other identifier beyond what is automatically present in a standard TLS connection.
 
+## Advertising (free tier)
+
+Free users see short ads between rounds. These are served by **Google AdMob** per their [Privacy Policy](https://policies.google.com/privacy). The first time you launch the app, iOS will show a system dialog asking whether you want apps to track you. Your choice applies to the ads you see:
+
+- **Allow:** AdMob can use your Apple Advertising Identifier to serve more relevant ads.
+- **Ask App Not to Track:** You still see ads, but they're non-personalised.
+
+Upgrading to **DoodleClue Pro** turns off all ads, no tracking identifier involved.
+
 ## What stays on your device
 
 The following are stored locally on your iPhone in standard iOS `UserDefaults` and never leave the device:
 
-- Your free-tier usage count for the current calendar month
 - Whether you have completed the one-time onboarding
 - Streak count
+- Game Center lifetime stats (total nails, longest streak)
 
 Uninstalling the app clears all of this.
 
