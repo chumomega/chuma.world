@@ -2,13 +2,14 @@
 
     <div class="wrapper">
       {%- assign default_paths = site.pages | map: "path" -%}
-      {%- assign page_paths = site.header_pages | default: default_paths -%}
       {%- if page.brand == "otc" -%}
         {%- assign brand_name = "Okoro Tech Consulting" -%}
         {%- assign brand_href = "/services/" -%}
+        {%- assign page_paths = site.header_pages_otc | default: site.header_pages | default: default_paths -%}
       {%- else -%}
         {%- assign brand_name = site.title -%}
         {%- assign brand_href = "/" -%}
+        {%- assign page_paths = site.header_pages | default: default_paths -%}
       {%- endif -%}
       <a class="site-title" rel="author" href="{{ brand_href | relative_url }}">{{ brand_name | escape }}</a>
   
@@ -26,10 +27,16 @@
           <div class="trigger">
             {%- for path in page_paths -%}
               {%- assign my_page = site.pages | where: "path", path | first -%}
-              {%- if my_page.layout != "home" and my_page.title -%}
-              <a class="page-link" href="{{ my_page.url | relative_url }}">{{ my_page.title | escape }}</a>
+              {%- comment -%}
+                Skip the link for the page the user is already on —
+                self-links clutter the nav without helping navigation.
+              {%- endcomment -%}
+              {%- if my_page.layout != "home" and my_page.title and my_page.url != page.url -%}
+                {%- assign link_label = my_page.nav_title | default: my_page.title -%}
+              <a class="page-link" href="{{ my_page.url | relative_url }}">{{ link_label | escape }}</a>
               {%- endif -%}
             {%- endfor -%}
+            <a class="page-link" href="mailto:{{ site.email }}?subject=Project%20inquiry">Contact</a>
             <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
               <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="4"/>

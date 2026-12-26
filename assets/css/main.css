@@ -118,6 +118,51 @@ a {
   border-bottom: 3px solid var(--color-accent);
 }
 
+/* Lay the header out with flexbox so brand and nav sit on the
+   same row at desktop widths, instead of each getting their own
+   centered line (Minima's floats + 800px wrapper don't fit the
+   longer "Okoro Tech Consulting" brand + full nav + toggle). */
+@media (min-width: 600px) {
+  .site-header > .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+  .site-header .site-title {
+    float: none;
+    line-height: 1.2;
+    white-space: nowrap;
+    font-size: 1.3rem;
+  }
+  .site-header .site-nav {
+    float: none;
+    /* Minima's .wrapper has a clearfix ::after that becomes a
+       phantom flex item, so space-between drops the nav in the
+       middle. margin-left: auto forces nav hard right regardless. */
+    margin-left: auto;
+  }
+  .site-header .site-nav .trigger {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: nowrap;
+  }
+  /* Pull the theme toggle in tight against the last nav item so
+     the whole right cluster reads as a single group rather than
+     a floating icon. */
+  .site-header .site-nav .theme-toggle {
+    margin-left: -0.5rem;
+  }
+  /* Minima adds 20px right-margin on each non-last page-link; let
+     the flex gap handle spacing instead. Nowrap keeps each label
+     from columnizing when the flex row runs out of room. */
+  .site-header .site-nav .page-link {
+    margin: 0 !important;
+    white-space: nowrap;
+  }
+}
+
 /* ── 4. Hero Section ──────────────────────────────────── */
 .hero {
   display: flex;
@@ -645,6 +690,18 @@ iframe {
   color: var(--color-text);
 }
 
+.services-mid-cta {
+  text-align: center;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.services-mid-cta p {
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  margin: 0 0 1rem;
+}
+
 .services-problem-list {
   list-style: none;
   padding: 0;
@@ -719,6 +776,25 @@ iframe {
 
 .case-study + .case-study {
   margin-top: 1rem;
+}
+
+.case-study--coming-soon {
+  border-style: dashed;
+  background: transparent;
+  box-shadow: none;
+  opacity: 0.85;
+}
+
+.case-study--coming-soon h3 {
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+}
+
+.case-study--coming-soon p {
+  color: var(--color-text-muted);
+  margin: 0;
+  font-size: 0.95rem;
 }
 
 /* Case studies with a side-by-side demo clip + body. Stacks to a
@@ -898,6 +974,7 @@ iframe {
 .service-card {
   display: flex;
   flex-direction: column;
+  position: relative;
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   background: var(--color-bg);
@@ -912,6 +989,27 @@ iframe {
   transform: translateY(-2px);
 }
 
+.service-card--featured {
+  border-color: var(--color-accent, #D9A441);
+  border-width: 2px;
+  padding: calc(1.75rem - 1px);
+}
+
+.service-card-badge {
+  position: absolute;
+  top: -0.65rem;
+  left: 1.25rem;
+  background: var(--color-accent, #D9A441);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  line-height: 1.2;
+}
+
 .service-card h3 {
   margin: 0 0 0.5rem;
   font-size: 1.4rem;
@@ -924,6 +1022,13 @@ iframe {
   color: var(--color-primary);
   margin: 0 0 0.5rem;
   letter-spacing: -0.01em;
+}
+
+.service-price-alt {
+  font-weight: 500;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  letter-spacing: 0;
 }
 
 .service-tagline {
@@ -960,6 +1065,13 @@ iframe {
   margin: 0 0 1.25rem;
 }
 
+.service-terms {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 0 0 1.25rem;
+  line-height: 1.6;
+}
+
 .service-card .cta-button,
 .service-card .cta-button--outline {
   align-self: flex-start;
@@ -969,7 +1081,7 @@ iframe {
 @media (min-width: 900px) {
   .services-tiers {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 1.5rem;
     align-items: stretch;
   }

@@ -1,0 +1,10 @@
+---
+# Front matter needed so Jekyll compiles this SCSS file.
+# Overrides minima theme variables before the theme imports.
+---
+
+// Widen the content column — Minima's 800px default is tight for
+// marketing pages (hero typography, service-card grid, logo strip).
+$content-width: 1120px;
+
+@import "minima";

@@ -45,12 +45,26 @@ theme: minima
 plugins:
   - jekyll-feed
 
-# Nav order (header iterates this list)
+# Primary nav. Two variants, keyed off page.brand in header.html:
+#
+# - header_pages_otc applies to OTC-branded pages (services). Kept
+#   tight to the consulting buyer's journey: Services + Projects
+#   (+ Contact, which is appended in the include).
+#
+# - header_pages applies to personal-brand pages (home, projects,
+#   stories, resume). Adds Resume back for recruiters/mentees.
+#
+# Stories lives at /stories/ but is reachable only via direct URL
+# or deep links — kept off both navs to avoid crowding.
+# The current page's own link is hidden in the loop.
 header_pages:
   - services.markdown
   - projects.markdown
-  - stories.markdown
   - resume.markdown
+
+header_pages_otc:
+  - services.markdown
+  - projects.markdown
 
 # Don't process .bak archive files
 exclude:

@@ -1,19 +1,20 @@
 ---
 layout: page
 title: Work With Me
+nav_title: Services
 permalink: /services/
 brand: otc
 og_title: "Okoro Tech Consulting — Your tech side, handled."
 og_image: /assets/og-cover-services.png
 og_image_alt: "Okoro Tech Consulting — Your tech side, handled."
-og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-stack web products for founders who want to launch the thing. Bloomberg / Amazon / Etsy alum."
+og_description: "Portfolio sites, iOS apps, Shopify stores, and full-stack web products for founders who want to launch the thing. Bloomberg / Amazon / Etsy alum."
 ---
 
 <!-- Hero -->
 <section class="services-hero">
   <h1>Launch the thing you've been meaning to launch.</h1>
   <p class="services-hero-tagline">
-    I built and launched products at <strong>Bloomberg</strong>, <strong>Amazon</strong>, and <strong>Etsy</strong>. Now I help builders launch the things they couldn't on their own — fast, live on the web, and built to keep building on.
+    I built and launched products at <strong>Bloomberg</strong>, <strong>Amazon</strong>, and <strong>Etsy</strong>. Now I help builders launch the things they've been stuck on — fast, live, and built to keep building on.
   </p>
   <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button">Book a 20-min scoping call</a>
 </section>
@@ -30,16 +31,12 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
         <img src="{{ site.baseurl }}/assets/Bloomberg_logo.svg" alt="Bloomberg">
         <img src="{{ site.baseurl }}/assets/amazon_ads.png" alt="Amazon Ads">
         <img src="{{ site.baseurl }}/assets/Etsy_logo.png" alt="Etsy">
-        <img src="{{ site.baseurl }}/assets/cuny_tech_prep_logo.png" alt="CUNY Tech Prep">
-        <img src="{{ site.baseurl }}/assets/justworks_logo.png" alt="Justworks">
         <img src="{{ site.baseurl }}/assets/Mastercard-logo.svg" alt="Mastercard">
         <img src="{{ site.baseurl }}/assets/ConEd_logo.svg" alt="Con Edison">
         <!-- duplicated for seamless loop -->
         <img src="{{ site.baseurl }}/assets/Bloomberg_logo.svg" alt="Bloomberg">
         <img src="{{ site.baseurl }}/assets/amazon_ads.png" alt="Amazon Ads">
         <img src="{{ site.baseurl }}/assets/Etsy_logo.png" alt="Etsy">
-        <img src="{{ site.baseurl }}/assets/cuny_tech_prep_logo.png" alt="CUNY Tech Prep">
-        <img src="{{ site.baseurl }}/assets/justworks_logo.png" alt="Justworks">
         <img src="{{ site.baseurl }}/assets/Mastercard-logo.svg" alt="Mastercard">
         <img src="{{ site.baseurl }}/assets/ConEd_logo.svg" alt="Con Edison">
       </div>
@@ -79,25 +76,40 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
   <ol class="services-method-list">
     <li>
       <h3>Plan</h3>
-      <p>Architecture before code. We scope on a call; you see "done" before I write a line.</p>
+      <p>We scope on a call. You see what "done" looks like before I write a line.</p>
     </li>
     <li>
       <h3>Build</h3>
-      <p>AI agents draft, I direct. Fast, without cutting corners.</p>
+      <p>AI drafts fast. I review every line before anything ships.</p>
     </li>
     <li>
       <h3>Review</h3>
-      <p>Every diff goes through me. Same bar as Bloomberg, Amazon, Etsy.</p>
+      <p>Every change goes through me — same bar as my Bloomberg, Amazon, and Etsy work.</p>
     </li>
     <li>
       <h3>Launch</h3>
-      <p>Deployed to your hosting — Vercel, Railway, the App Store — wired to your domain.</p>
+      <p>Deployed, wired to your domain, live.</p>
     </li>
     <li>
       <h3>Handoff</h3>
-      <p>You leave with the repo, a <code>CLAUDE.md</code>, and a 30-min Claude Code setup session.</p>
+      <p>You leave with everything you need to keep building on your own.</p>
     </li>
   </ol>
+</section>
+
+<!-- Why Me -->
+<section class="services-why-me">
+  <h2>Why me</h2>
+  <p>
+    You're not hiring a freelancer who learned this last quarter.
+  </p>
+  <ul class="services-why-me-list">
+    <li><strong>I review every line.</strong> AI drafts fast; I decide what ships. Same bar as my Bloomberg, Amazon, and Etsy work.</li>
+    <li><strong>Written scope before any deposit.</strong> You sign off on deliverables, timeline, and payments before I write a line of code.</li>
+    <li><strong>You own everything.</strong> Full access to the code and your hosting — plus a plain-English guide so you (or any engineer) can pick up where I left off.</li>
+    <li><strong>I've shipped my own.</strong> Tempo64, Echo Chamber, PodRank, ScalePal — all live in the App Store, built solo.</li>
+    <li><strong>You're hiring a real business.</strong> Work is delivered through <strong>Okoro Tech Consulting LLC</strong>. Contracts, invoicing, and ownership all run through the company.</li>
+  </ul>
 </section>
 
 <!-- Proof / Case Studies -->
@@ -114,7 +126,7 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
     <div class="case-study-body">
       <h3>SneakySneaks — modernized & launched</h3>
       <p>
-        A sneaker app frozen on Spring Boot 2 and React 15. I rebuilt it on Spring Boot 3.3 + Java 17, React 18 + Webpack 5, swapped in PostgreSQL with form-based auth, added realtime updates over WebSocket, and deployed it to Railway as a single artifact. Documented in a <code>CLAUDE.md</code> at the repo root so it stays maintainable.
+        A sneaker app stuck on outdated tech. I rebuilt it on a modern stack, added sign-in and real-time updates, and shipped it live — fully documented so anyone can pick it up.
       </p>
       <p class="case-study-meta">
         Stack: Spring Boot 3.3 · Java 17 · React 18 · PostgreSQL · WebSocket/STOMP · Railway
@@ -130,16 +142,30 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
     <div class="case-study-body">
       <h3>Tempo64 — chess games as vertical shorts</h3>
       <p>
-        A native iOS app that turns a PGN or chess.com link into a 1080×1920 H.264 short with timed SFX — gunshots on hanging pieces, "fahh / bruh / rizz" on check, a TikTok-core flourish on mate. Rendered on-device with AVFoundation; no server, no upload. Shipped with a chess.com URL importer (callback API + Published-Data archive) so users can paste a link instead of hunting for the PGN. Project layout managed via XcodeGen, audio mix composed in float32 PCM, video and audio rendered in parallel and muxed via AVAssetExportSession.
+        Turns any chess.com game into a TikTok-ready vertical video, with sound effects that match the moves — gunshots on blunders, "rizz" on check, a flourish on checkmate. Users paste a link; the video renders on their phone, no uploads or servers. Live in the App Store.
       </p>
       <p class="case-study-meta">
         Stack: Swift · SwiftUI · AVFoundation · ChessKit · XcodeGen · GitHub Pages (marketing)
       </p>
     </div>
   </div>
+  <div class="case-study case-study--coming-soon">
+    <div class="case-study-body">
+      <h3>New client case study — in progress</h3>
+      <p>
+        Just wrapped a build for a client. Full case study goes up once they've given written approval.
+      </p>
+    </div>
+  </div>
   <div class="services-proof-more">
     <a href="{{ site.baseurl }}/projects/" class="cta-button cta-button--outline">See all my projects →</a>
   </div>
+</section>
+
+<!-- Mid-page CTA -->
+<section class="services-mid-cta">
+  <p>Like what you see?</p>
+  <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button">Book a 20-min scoping call</a>
 </section>
 
 <!-- Services -->
@@ -154,8 +180,8 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
       <li>Custom-designed personal site or landing page</li>
       <li>Mobile-responsive, fast, accessible</li>
       <li>Deployed to your hosting with HTTPS</li>
-      <li>30-min Claude Code setup session so you can iterate yourself</li>
-      <li>Documented codebase you own outright</li>
+      <li>Walkthrough of how to update it yourself</li>
+      <li>You own everything and can update it yourself</li>
     </ul>
     <p class="service-not-included"><strong>Not included:</strong> ongoing content writing, photoshoots, branding from scratch.</p>
     <p class="service-timeline">Typical timeline: 1–2 weeks.</p>
@@ -163,49 +189,66 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
   </div>
 
   <div class="service-card">
+    <h3>Shopify Store</h3>
+    <p class="service-price">Starts at $2,000</p>
+    <p class="service-tagline">Your products, your domain, live and taking orders.</p>
+    <ul>
+      <li>Store setup on a Shopify theme that fits your brand</li>
+      <li>Custom sections tailored to what you sell</li>
+      <li>Your domain connected and checkout ready to go</li>
+      <li>Handoff session so you can run the store yourself</li>
+      <li>You own everything and can update it yourself</li>
+    </ul>
+    <p class="service-not-included"><strong>Not included:</strong> Shopify subscription (yours, direct to Shopify), premium theme or app fees, product photography and copywriting, payment processor fees.</p>
+    <p class="service-timeline">Timeline and price scoped on the call.</p>
+    <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button cta-button--outline">Book a scoping call</a>
+  </div>
+
+  <div class="service-card">
     <h3>iOS App + App Store Submission</h3>
-    <p class="service-price">Starts at $1,500</p>
+    <p class="service-price">Starts at $2,500</p>
     <p class="service-tagline">Your first app, in the App Store, with your name on it.</p>
     <ul>
       <li>A working iOS app built around your idea</li>
       <li>Submitted to the App Store under your developer account</li>
       <li>Walkthrough of how to update it yourself</li>
-      <li>Source code + documentation</li>
+      <li>You own everything and can update it yourself</li>
     </ul>
-    <p class="service-not-included"><strong>Not included:</strong> Apple Developer Program fee ($99/yr — yours to keep), guaranteed App Store approval (Apple decides), backend services beyond what the app needs.</p>
+    <p class="service-not-included"><strong>Not included:</strong> backend / server (accounts, data synced across devices, push from a server, admin dashboards), Apple Developer Program fee ($99/yr — yours to keep), guaranteed App Store approval (Apple decides).</p>
     <p class="service-timeline">Typical timeline: 2–4 weeks (plus Apple's review window).</p>
     <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button cta-button--outline">Book a scoping call</a>
   </div>
 
   <div class="service-card">
     <h3>Full-Stack Web App</h3>
-    <p class="service-price">Starts at $3,500</p>
+    <p class="service-price">Starts at $5,000</p>
     <p class="service-tagline">A real product, with a real backend, deployed and yours.</p>
     <ul>
-      <li>Frontend + backend + database, architected to scale</li>
-      <li>User auth, deployment, and your custom domain wired up</li>
-      <li>Code review and architecture decisions documented</li>
-      <li>Handoff session covering how to extend it</li>
+      <li>Frontend + backend + database, built to scale</li>
+      <li>User sign-in, deployment, and your custom domain wired up</li>
+      <li>Handoff session so you can run it yourself</li>
+      <li>You own everything and can update it yourself</li>
     </ul>
     <p class="service-not-included"><strong>Not included:</strong> hosting/database costs (passed through at-cost), payments integration unless scoped in, ongoing maintenance.</p>
     <p class="service-timeline">Typical timeline: 3–6 weeks. 30/30/40 payment milestones.</p>
     <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button cta-button--outline">Book a scoping call</a>
   </div>
-</section>
 
-<!-- Why Me -->
-<section class="services-why-me">
-  <h2>Why me</h2>
-  <p>
-    You're not hiring a freelancer who learned this last quarter. A few things that come with every project:
-  </p>
-  <ul class="services-why-me-list">
-    <li><strong>I review every diff.</strong> AI drafts fast; I decide what ships. Same bar as Bloomberg, Amazon, Etsy.</li>
-    <li><strong>Written scope before any deposit.</strong> You sign off on an SOW — deliverables, timeline, and payment milestones — before I write a line of code.</li>
-    <li><strong>You own the repo.</strong> Code, deployment access, and a <code>CLAUDE.md</code> that any engineer (or you with Claude Code) can pick up.</li>
-    <li><strong>I've shipped my own.</strong> Tempo64, Echo Chamber, PodRank, ScalePal — all live in the App Store, built solo. Proof I can take an idea to a store listing without hand-holding.</li>
-    <li><strong>You're hiring a real business.</strong> Work is delivered through <strong>Okoro Tech Consulting LLC</strong>. Contracts, invoicing, and IP assignment all run through the company.</li>
-  </ul>
+  <div class="service-card service-card--featured">
+    <span class="service-card-badge">Recurring</span>
+    <h3>Monthly Tech Support</h3>
+    <p class="service-price">$250/mo <span class="service-price-alt">· $200/mo for past project clients</span></p>
+    <p class="service-tagline">You bring the raw vision. I turn it into live changes.</p>
+    <ul>
+      <li>Up to 2 hours a month of updates, small fixes, and small improvements</li>
+      <li>A monthly check-up on your site or app</li>
+      <li>Replies within 2 business days</li>
+    </ul>
+    <p class="service-terms">
+      <strong>How it works:</strong> billed monthly in advance. 3-month initial term, then month to month with 30 days' notice. Unused hours don't roll over. Extra work is $125/hour for new clients, $100/hour for past project clients, approved in advance. Larger features are quoted separately. Hosting, platform, and app fees are not included.
+    </p>
+    <a href="https://calendly.com/chumaokoro/scoping-call/" class="cta-button cta-button--outline">Book a scoping call</a>
+  </div>
 </section>
 
 <!-- FAQ -->
@@ -214,27 +257,27 @@ og_description: "Okoro Tech Consulting — portfolio sites, iOS apps, and full-s
 
   <div class="faq-item">
     <h3>How does payment work?</h3>
-    <p>Stripe Invoice from Okoro Tech Consulting LLC. 50% deposit upfront, 50% on delivery for the portfolio and iOS tiers. Full-stack tier is 30/30/40 against milestones we agree on in the SOW I send before any deposit.</p>
+    <p>Stripe Invoice from Okoro Tech Consulting LLC. 50% upfront, 50% on delivery for Portfolio, Shopify, and iOS tiers. Full-stack is 30/30/40 against milestones agreed on in the written scope.</p>
   </div>
 
   <div class="faq-item">
     <h3>Will I be locked into your work?</h3>
-    <p>No. You own the repo. You get a <code>CLAUDE.md</code> documenting the codebase so any engineer — or you, with Claude Code — can pick up where I left off.</p>
+    <p>No. You own all the code and access, and leave with a plain-English guide to the project so anyone — including you — can pick up where I left off.</p>
   </div>
 
   <div class="faq-item">
     <h3>What if I don't like the output?</h3>
-    <p>Each tier includes two rounds of revisions on the deliverable. We catch most direction issues during the planning phase before any code is written, which is why scoping calls matter.</p>
+    <p>Each tier includes one round of revisions — one consolidated list of changes, sent in at once. Anything after that round is quoted separately. Most direction issues get caught on the scoping call, before any code is written.</p>
   </div>
 
   <div class="faq-item">
     <h3>Why not use Cursor or Lovable myself?</h3>
-    <p>You can. Most people get 60% of the way and stall on auth, deployment, or the next feature. I get you to a launched, working app — and on the handoff call, I teach you how to keep going.</p>
+    <p>You can. Most people get 60% of the way and stall on sign-in, deployment, or the next feature. I get you to a launched, working product — and show you how to keep going.</p>
   </div>
 
   <div class="faq-item">
     <h3>Did you use AI to build this?</h3>
-    <p>Yes — AI writes the first draft. I review every line, refactor what doesn't meet my bar, and own the result. You're hiring a senior engineer with nearly a decade of experience shipping production software — including roles at Bloomberg, Amazon, and Etsy — not a prompt-and-pray service.</p>
+    <p>Yes — AI writes the first draft. I review every line, rewrite what doesn't meet my standard, and take responsibility for the result. You're hiring a senior engineer with nearly a decade shipping production software at Bloomberg, Amazon, and Etsy — not a prompt-and-pray service.</p>
   </div>
 
   <div class="faq-item">
