@@ -116,20 +116,11 @@ og_description: "Portfolio sites, iOS apps, Shopify stores, and full-stack web p
 <section class="services-proof">
   <h2>What this looks like in practice</h2>
   <p class="services-proof-intro">Featured case studies from my own work — and a link to the rest.</p>
-  <div class="case-study case-study--with-media">
-    <video class="case-study-media case-study-media--landscape"
-           autoplay muted loop playsinline
-           poster="{{ site.baseurl }}/assets/demos/sneakysneaks-poster.jpg">
-      <source src="{{ site.baseurl }}/assets/demos/sneakysneaks.mp4" type="video/mp4">
-      <source src="{{ site.baseurl }}/assets/demos/sneakysneaks.webm" type="video/webm">
-    </video>
+  <div class="case-study case-study--coming-soon">
     <div class="case-study-body">
-      <h3>SneakySneaks — modernized & launched</h3>
+      <h3>New client case study — in progress</h3>
       <p>
-        A sneaker app stuck on outdated tech. I rebuilt it on a modern stack, added sign-in and real-time updates, and shipped it live — fully documented so anyone can pick it up.
-      </p>
-      <p class="case-study-meta">
-        Stack: Spring Boot 3.3 · Java 17 · React 18 · PostgreSQL · WebSocket/STOMP · Railway
+        Just wrapped a build for a client. Full case study goes up once they've given written approval.
       </p>
     </div>
   </div>
@@ -149,11 +140,33 @@ og_description: "Portfolio sites, iOS apps, Shopify stores, and full-stack web p
       </p>
     </div>
   </div>
-  <div class="case-study case-study--coming-soon">
+  <div class="case-study case-study--with-media">
+    <img class="case-study-media case-study-media--portrait"
+         src="{{ site.baseurl }}/assets/demos/tastemakers-hero.png"
+         alt="TasteMakers — 'Reviews from your crew' marketing screenshot"
+         loading="lazy" />
     <div class="case-study-body">
-      <h3>New client case study — in progress</h3>
+      <h3>TasteMakers — location reviews, shared</h3>
       <p>
-        Just wrapped a build for a client. Full case study goes up once they've given written approval.
+        An iOS app for logging places you've been and sharing honest reviews with friends. Native app + web share pages, so a tap on a shared link opens a real page with a map and photos — no app install required.
+      </p>
+      <p class="case-study-meta">
+        Stack: Swift · SwiftUI · Supabase · monorepo
+      </p>
+    </div>
+  </div>
+  <div class="case-study case-study--with-media">
+    <img class="case-study-media case-study-media--portrait"
+         src="{{ site.baseurl }}/assets/demos/echochamber-hero.png"
+         alt="Echo Chamber — 'Detect bias at a glance' marketing screenshot"
+         loading="lazy" />
+    <div class="case-study-body">
+      <h3>Echo Chamber — break the bubble</h3>
+      <p>
+        A bias detector for what you watch — iOS app and Chrome extension. See the political breakdown of any video at a glance, then get a short list of content from a different perspective. Live in the App Store and Chrome Web Store.
+      </p>
+      <p class="case-study-meta">
+        Stack: Swift · SwiftUI · Chrome Extensions API · AI content analysis
       </p>
     </div>
   </div>

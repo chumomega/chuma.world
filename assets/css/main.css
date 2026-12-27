@@ -105,10 +105,14 @@ a {
   color: var(--color-text);
 }
 
-[data-theme="dark"] .cta-button,
-[data-theme="dark"] .cta-button:hover,
-[data-theme="dark"] .cta-button:active,
-[data-theme="dark"] .cta-button:visited {
+/* Filled CTA in dark mode: gold background (--color-primary flips
+   to gold) needs dark text for contrast. Explicitly exclude the
+   outline variant — it has a transparent background and needs
+   light text to stay readable. */
+[data-theme="dark"] .cta-button:not(.cta-button--outline),
+[data-theme="dark"] .cta-button:not(.cta-button--outline):hover,
+[data-theme="dark"] .cta-button:not(.cta-button--outline):active,
+[data-theme="dark"] .cta-button:not(.cta-button--outline):visited {
   color: #0F3D2E;
 }
 
@@ -819,6 +823,10 @@ iframe {
   background: #000;
   box-shadow: var(--shadow-sm);
   flex-shrink: 0;
+  object-fit: cover;
+  /* Anchor to top so marketing screenshot headlines stay visible
+     when the image's aspect ratio is taller than the container. */
+  object-position: top;
 }
 
 /* Same width for landscape AND portrait clips so the body text
